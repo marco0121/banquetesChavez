@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marco0121.github.io/banquetesChavez/sitemap.xml
