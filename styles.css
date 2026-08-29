@@ -4,17 +4,17 @@
 
 :root {
 
-    --black: #111111;
-    --black-soft: #1b1b1b;
+    --black: #3b111b;
+    --black-soft: #541827;
 
-    --gold: #c89b3c;
-    --gold-light: #e3bd67;
+    --gold: #c99a3d;
+    --gold-light: #edcb7b;
 
-    --cream: #f7f2e8;
+    --cream: #fff8ed;
 
     --white: #ffffff;
 
-    --gray: #666666;
+    --gray: #6d5960;
 
     --whatsapp: #25d366;
     --whatsapp-dark: #128c7e;
@@ -49,6 +49,7 @@ html {
 body {
 
     font-family:
+            "Segoe UI",
             Arial,
             Helvetica,
             sans-serif;
@@ -58,6 +59,18 @@ body {
     color: var(--black);
 
     line-height: 1.6;
+
+}
+
+h1,
+h2,
+h3,
+.logo {
+
+    font-family:
+            Georgia,
+            "Times New Roman",
+            serif;
 
 }
 
